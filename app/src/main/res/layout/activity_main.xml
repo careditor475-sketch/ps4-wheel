@@ -5,7 +5,7 @@
     android:layout_height="match_parent"
     android:background="@color/background"
     android:layoutDirection="ltr"
-    android:motionEventSplittingEnabled="true"
+    android:splitMotionEvents="true"
     android:orientation="horizontal">
 
     <com.ps4wheel.app.ui.PadButton
