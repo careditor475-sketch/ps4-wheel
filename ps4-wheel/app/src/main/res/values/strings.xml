@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PS4 Wheel</string>
+    <string name="brake">BRAKE\nL2</string>
+    <string name="gas">GAS\nR2</string>
+    <string name="handbrake">HAND\nBRAKE\nR1</string>
+    <string name="triangle">△\nENTER / EXIT</string>
+    <string name="circle">○\nCAMERA</string>
+    <string name="options">OPTIONS</string>
+    <string name="cross">✕</string>
+    <string name="square">□</string>
+    <string name="left">◀</string>
+    <string name="up">▲</string>
+    <string name="down">▼</string>
+    <string name="right">▶</string>
+    <string name="ps">PS</string>
+    <string name="walk">WALK</string>
+    <string name="recenter">RECENTER</string>
+    <string name="connect">CONNECT</string>
+    <string name="disconnect">DISCONNECT</string>
+    <string name="setup">SETUP</string>
+    <string name="not_connected">Not connected</string>
+    <string name="angle_zero">0°</string>
+    <string name="angle_format">%1$d°</string>
+    <string name="centered">Centered</string>
+    <string name="hold_upright">Hold the phone upright, then recenter</string>
+    <string name="no_sensor">This phone has no game rotation sensor (it needs a gyroscope)</string>
+    <string name="exit_question">Close PS4 Wheel?</string>
+    <string name="exit">Close</string>
+    <string name="settings_title">Settings and PS4 pairing</string>
+    <string name="done">Done</string>
+    <string name="host_hint">PS4 IP address</string>
+    <string name="find">Find PS4 on this Wi-Fi</string>
+    <string name="account_hint">PSN Account ID (Base64)</string>
+    <string name="pin_hint">8-digit code shown on the PS4</string>
+    <string name="pair">Pair</string>
+    <string name="wake">Wake PS4 from rest mode</string>
+    <string name="show_log">Show connection log</string>
+    <string name="max_angle_format">Max steering angle: %1$d°</string>
+    <string name="deadzone_format">Deadzone: %1$.1f°</string>
+    <string name="searching">Searching…</string>
+    <string name="none_found">No PS4 found. Type its IP address instead.</string>
+    <string name="found_format">Found %1$s at %2$s (%3$s)</string>
+    <string name="resting">rest mode</string>
+    <string name="awake">on</string>
+    <string name="need_host">Enter the PS4 IP address.</string>
+    <string name="bad_account">The Account ID is not valid. It looks like AbCdEfGhIjk= (12 characters).</string>
+    <string name="bad_pin">The code must be 8 digits.</string>
+    <string name="pairing">Pairing…</string>
+    <string name="pair_failed">Pairing failed. Keep the code screen open on the PS4 and check the log below.</string>
+    <string name="paired_with">Paired with %1$s. Close this and press CONNECT.</string>
+    <string name="pair_first">Pair with the PS4 first.</string>
+    <string name="wake_sent">Wake signal sent. Wait about 30 seconds.</string>
+    <string name="log_title">Connection log</string>
+    <string name="log_empty">Nothing logged yet.</string>
+</resources>

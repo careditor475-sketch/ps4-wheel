@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Forced left-to-right so brake stays on the left whatever the system language is. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:layoutDirection="ltr"
+    android:motionEventSplittingEnabled="true"
+    android:orientation="horizontal">
+
+    <com.ps4wheel.app.ui.PadButton
+        android:id="@+id/pedal_brake"
+        style="@style/Pedal"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/pedal_brake"
+        android:text="@string/brake" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="2"
+        android:orientation="vertical"
+        android:padding="4dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="76dp"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <com.ps4wheel.app.ui.PadButton
+                    android:id="@+id/btn_triangle"
+                    style="@style/Pad"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/triangle" />
+
+                <com.ps4wheel.app.ui.PadButton
+                    android:id="@+id/btn_r1"
+                    style="@style/Pad"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/handbrake" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/status"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:gravity="center"
+                    android:maxLines="2"
+                    android:text="@string/not_connected"
+                    android:textColor="@color/bad"
+                    android:textSize="12sp" />
+
+                <com.ps4wheel.app.ui.WheelView
+                    android:id="@+id/wheel"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <TextView
+                    android:id="@+id/angle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="monospace"
+                    android:text="@string/angle_zero"
+                    android:textColor="@color/accent"
+                    android:textSize="28sp" />
+
+                <Button
+                    android:id="@+id/recenter"
+                    style="@style/Dash"
+                    android:text="@string/recenter" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/connect"
+                        style="@style/Dash"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="@string/connect" />
+
+                    <Button
+                        android:id="@+id/settings"
+                        style="@style/Dash"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="@string/setup" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="76dp"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <com.ps4wheel.app.ui.PadButton
+                    android:id="@+id/btn_options"
+                    style="@style/Pad"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/options" />
+
+                <com.ps4wheel.app.ui.PadButton
+                    android:id="@+id/btn_circle"
+                    style="@style/Pad"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/circle" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- menus and walking on foot -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:orientation="horizontal">
+
+                <com.ps4wheel.app.ui.PadButton
+                    android:id="@+id/btn_cross"
+                    style="@style/Pad.Small"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:text="@string/cross" />
+
+                <com.ps4wheel.app.ui.PadButton
+                    android:id="@+id/btn_square"
+                    style="@style/Pad.Small"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:text="@string/square" />
+
+                <com.ps4wheel.app.ui.PadButton
+                    android:id="@+id/btn_left"
+                    style="@style/Pad.Small"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:text="@string/left" />
+
+                <com.ps4wheel.app.ui.PadButton
+                    android:id="@+id/btn_up"
+                    style="@style/Pad.Small"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:text="@string/up" />
+
+                <com.ps4wheel.app.ui.PadButton
+                    android:id="@+id/btn_down"
+                    style="@style/Pad.Small"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:text="@string/down" />
+
+                <com.ps4wheel.app.ui.PadButton
+                    android:id="@+id/btn_right"
+                    style="@style/Pad.Small"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:text="@string/right" />
+
+                <com.ps4wheel.app.ui.PadButton
+                    android:id="@+id/btn_ps"
+                    style="@style/Pad.Small"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:text="@string/ps" />
+
+                <com.ps4wheel.app.ui.PadButton
+                    android:id="@+id/btn_walk"
+                    style="@style/Pad.Small"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:text="@string/walk" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <com.ps4wheel.app.ui.PadButton
+        android:id="@+id/pedal_gas"
+        style="@style/Pedal"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/pedal_gas"
+        android:text="@string/gas" />
+</LinearLayout>
